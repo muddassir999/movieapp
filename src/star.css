@@ -1,0 +1,21 @@
+.starRating {
+  display: flex;
+  gap: 1px; /* space between stars */
+}
+
+.starRating button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 28px;
+  color: gray;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.starRating button:hover {
+  transform: scale(1.2);
+}
+
+.starRating button.active {
+  color: gold;
+}

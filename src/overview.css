@@ -1,0 +1,15 @@
+.Overview{
+margin-left: 550px;
+justify-content: center;
+align-items: center;
+display: block;
+max-width: 600px;
+}
+.Overview h1{
+    text-align: center;
+    
+}
+.Overview p{
+    text-align: center;
+    margin-right: 17px;
+}
